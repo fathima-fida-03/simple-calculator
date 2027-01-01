@@ -20,3 +20,4 @@ Original repository: https://github.com/Mindslayer001/Simple-Calculator
 
 I used the original project as a starting point and customized its colour scheme to create my own version.
 
+(preview.png)
